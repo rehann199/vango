@@ -27,7 +27,7 @@ The project was inspected read-only. Where behaviour could not be confirmed it i
 
 ## Images
 
-Screens come from demo data and contain no personal information.
+Screens come from sample data and contain no personal information.
 
 ## Publication checks
 

@@ -34,7 +34,7 @@ flowchart LR
 |---|---|
 | Flutter interface | Role-based screens, English and Urdu |
 | State and routing | Riverpod and go_router |
-| Repositories | Live Firebase or seeded demo data |
+| Repositories | Live Firebase or seeded sample data |
 | Server logic | Cloud Functions and security rules |
 
 

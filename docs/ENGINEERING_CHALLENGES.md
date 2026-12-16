@@ -36,13 +36,13 @@ Behaviour stays consistent between them.
 
 ---
 
-## 3. A demo mode that cannot touch live data
+## 3. A sample mode that cannot touch live data
 
 **Problem**
 Showing the product should not create real bookings.
 
 **Engineering approach**
-A seeded demo mode sits beside the live mode.
+A seeded sample mode sits beside the live mode.
 
 **Trade-offs**
 Two data paths to maintain.

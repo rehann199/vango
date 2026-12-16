@@ -29,4 +29,4 @@ Vango organises shared van transport. Riders and parents find verified drivers, 
 | Booking | Find a driver, book a seat and agree a fare within a range set by the administrator |
 | Safety | Driver verification, live map, SOS, ratings and complaints |
 | Languages | English and Urdu, with right-to-left layout; light and dark themes |
-| Modes | A live Firebase mode and a seeded demo mode |
+| Modes | A live Firebase mode and a seeded sample mode |

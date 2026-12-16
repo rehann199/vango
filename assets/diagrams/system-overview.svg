@@ -21,7 +21,7 @@
   <text x="76" y="284" class="s">Riverpod and go_router</text>
   <rect x="60" y="312" width="600" height="66" rx="8" fill="#0c1a2e" stroke="#ff8a3d" stroke-opacity="0.5"/>
   <text x="76" y="339" class="b">Repositories</text>
-  <text x="76" y="362" class="s">Live Firebase or seeded demo data</text>
+  <text x="76" y="362" class="s">Live Firebase or seeded sample data</text>
   <rect x="60" y="390" width="600" height="66" rx="8" fill="#0c1a2e" stroke="#ff8a3d" stroke-opacity="0.5"/>
   <text x="76" y="417" class="b">Server logic</text>
   <text x="76" y="440" class="s">Cloud Functions and security rules</text>

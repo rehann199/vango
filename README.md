@@ -19,7 +19,7 @@ Flutter · Dart · Riverpod · Firebase · Google Maps
     <td><img src="assets/screenshots/vango-pickup.webp" width="250" alt="Pickup point choice screen" /></td>
   </tr>
 </table>
-<sub>Screens from the app's demo data.</sub>
+<sub>Screens from the app's sample data.</sub>
 
 </div>
 
@@ -35,7 +35,7 @@ Flutter · Dart · Riverpod · Firebase · Google Maps
 | **Booking** | Find a driver, book a seat and agree a fare within a range set by the administrator |
 | **Safety** | Driver verification, live map, SOS, ratings and complaints |
 | **Languages** | English and Urdu, with right-to-left layout; light and dark themes |
-| **Modes** | A live Firebase mode and a seeded demo mode |
+| **Modes** | A live Firebase mode and a seeded sample mode |
 
 
 ## Screenshots
@@ -67,9 +67,9 @@ Flutter · Dart · Riverpod · Firebase · Google Maps
 - **Approach:** roles share one codebase with role-specific navigation and server-side rules.
 - **Outcome:** behaviour stays consistent between them.
 
-### A demo mode that cannot touch live data
+### A sample mode that cannot touch live data
 - **Problem:** showing the product should not create real bookings.
-- **Approach:** a seeded demo mode sits beside the live mode.
+- **Approach:** a seeded sample mode sits beside the live mode.
 - **Outcome:** the product can be explored safely.
 
 More: [docs/ENGINEERING_CHALLENGES.md](docs/ENGINEERING_CHALLENGES.md).

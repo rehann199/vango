@@ -13,7 +13,7 @@ Vango organises shared van transport. Riders and parents find verified drivers, 
 | Trust | Drivers are verified before they appear |
 | Visibility | Families can follow a trip |
 | Language | English and right-to-left Urdu |
-| Demo safety | Demo data is separate from live data |
+| Sample-mode safety | Sample data is separate from live data |
 
 
 ## 3. Architecture
@@ -30,9 +30,9 @@ Open haggling lets either side drift far from a reasonable fare. So offers are c
 
 Separate apps would triple the maintenance. So roles share one codebase with role-specific navigation and server-side rules. Every change has to be checked across roles.
 
-### A demo mode that cannot touch live data
+### A sample mode that cannot touch live data
 
-Showing the product should not create real bookings. So a seeded demo mode sits beside the live mode. Two data paths to maintain.
+Showing the product should not create real bookings. So a seeded sample mode sits beside the live mode. Two data paths to maintain.
 
 ## 5. Technology
 
