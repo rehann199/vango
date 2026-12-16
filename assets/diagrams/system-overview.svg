@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 606" role="img" aria-labelledby="t d">
+  <title id="t">Vango system overview</title>
+  <desc id="d">Layers: Flutter interface, State and routing, Repositories, Server logic. Connected: Firebase, Maps, Device.</desc>
+  <style>
+    text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; fill: #eef4f8; }
+    .h { font-size: 26px; font-weight: 700; }
+    .k { font-size: 13px; fill: #ff8a3d; letter-spacing: 1.5px; font-weight: 700; }
+    .b { font-size: 17px; font-weight: 600; }
+    .s { font-size: 14px; fill: #b9c8d4; }
+  </style>
+  <rect width="1200" height="606" rx="16" fill="#0c1a2e"/>
+  <text x="40" y="52" class="h">Vango: system overview</text>
+  <text x="40" y="78" class="s">Conceptual view. Names describe responsibilities, not production identifiers.</text>
+  <rect x="40" y="110" width="640" height="376" rx="12" fill="#142a47" stroke="#ff8a3d" stroke-width="2"/>
+  <text x="60" y="140" class="k">PLATFORM: ANDROID · WEB</text>
+  <rect x="60" y="156" width="600" height="66" rx="8" fill="#0c1a2e" stroke="#ff8a3d" stroke-opacity="0.5"/>
+  <text x="76" y="183" class="b">Flutter interface</text>
+  <text x="76" y="206" class="s">Role-based screens, English and Urdu</text>
+  <rect x="60" y="234" width="600" height="66" rx="8" fill="#0c1a2e" stroke="#ff8a3d" stroke-opacity="0.5"/>
+  <text x="76" y="261" class="b">State and routing</text>
+  <text x="76" y="284" class="s">Riverpod and go_router</text>
+  <rect x="60" y="312" width="600" height="66" rx="8" fill="#0c1a2e" stroke="#ff8a3d" stroke-opacity="0.5"/>
+  <text x="76" y="339" class="b">Repositories</text>
+  <text x="76" y="362" class="s">Live Firebase or seeded demo data</text>
+  <rect x="60" y="390" width="600" height="66" rx="8" fill="#0c1a2e" stroke="#ff8a3d" stroke-opacity="0.5"/>
+  <text x="76" y="417" class="b">Server logic</text>
+  <text x="76" y="440" class="s">Cloud Functions and security rules</text>
+  <rect x="740" y="110" width="420" height="134" rx="12" fill="#142a47" stroke="#ff8a3d" stroke-width="1.5"/>
+  <text x="760" y="140" class="k">FIREBASE</text>
+  <text x="760" y="168" class="s">Authentication</text>
+  <text x="760" y="194" class="s">Firestore and Realtime Database</text>
+  <text x="760" y="220" class="s">Storage, Messaging, Functions</text>
+  <path d="M680 177 H736" stroke="#ff8a3d" stroke-width="2"/>
+  <circle cx="736" cy="177" r="4" fill="#ff8a3d"/>
+  <rect x="740" y="260" width="420" height="82" rx="12" fill="#142a47" stroke="#ff8a3d" stroke-width="1.5"/>
+  <text x="760" y="290" class="k">MAPS</text>
+  <text x="760" y="318" class="s">Google Maps and OpenStreetMap</text>
+  <path d="M680 301 H736" stroke="#ff8a3d" stroke-width="2"/>
+  <circle cx="736" cy="301" r="4" fill="#ff8a3d"/>
+  <rect x="740" y="358" width="420" height="82" rx="12" fill="#142a47" stroke="#ff8a3d" stroke-width="1.5"/>
+  <text x="760" y="388" class="k">DEVICE</text>
+  <text x="760" y="416" class="s">Location</text>
+  <path d="M680 399 H736" stroke="#ff8a3d" stroke-width="2"/>
+  <circle cx="736" cy="399" r="4" fill="#ff8a3d"/>
+  <text x="40" y="520" class="k">MAIN FLOW</text>
+  <rect x="40" y="534" width="259" height="50" rx="8" fill="#142a47" stroke="#ff8a3d" stroke-opacity="0.7"/>
+  <text x="170" y="565" text-anchor="middle" class="s">Find driver</text>
+  <path d="M305 553 l12 6 l-12 6 z" fill="#ff8a3d"/>
+  <rect x="327" y="534" width="259" height="50" rx="8" fill="#142a47" stroke="#ff8a3d" stroke-opacity="0.7"/>
+  <text x="456" y="565" text-anchor="middle" class="s">Negotiate</text>
+  <path d="M592 553 l12 6 l-12 6 z" fill="#ff8a3d"/>
+  <rect x="614" y="534" width="259" height="50" rx="8" fill="#142a47" stroke="#ff8a3d" stroke-opacity="0.7"/>
+  <text x="744" y="565" text-anchor="middle" class="s">Book seat</text>
+  <path d="M879 553 l12 6 l-12 6 z" fill="#ff8a3d"/>
+  <rect x="901" y="534" width="259" height="50" rx="8" fill="#142a47" stroke="#ff8a3d" stroke-opacity="0.7"/>
+  <text x="1030" y="565" text-anchor="middle" class="s">Follow trip</text>
+</svg>
